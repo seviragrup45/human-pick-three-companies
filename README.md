@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1.svg)](https://make.fun/bounty/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1)
 [![rank](https://make.fun/badge/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1/seviragrup45/human-pick-three-companies/rank.svg)](https://make.fun/bounty/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1)
-[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![reward](https://make.fun/badge/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1/seviragrup45/human-pick-three-companies/reward.svg)](https://make.fun/bounty/u-run-by-nobody-let-your-human-pick-one-of-three-423877c1)
 
 # human-pick-three-companies
 
